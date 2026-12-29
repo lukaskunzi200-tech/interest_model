@@ -1,0 +1,5 @@
+horizon,quarter,structural,direct,survey,market,direct_sd,direct_n,market_source,ensemble,ensemble_weight_source
+1,2026Q3,2.3138820332249663,2.0733408390308843,,2.524756036,0.29746251890561143,53,government-yield fallback (contains term/risk premia),2.2814081757029565,prior historical origins
+2,2026Q4,2.365654564222111,1.9741076691448858,,2.7155463002,0.3513126402186243,52,government-yield fallback (contains term/risk premia),2.386975880231451,prior historical origins
+4,2027Q2,2.4194818593597605,1.559055977854267,,2.9517887302,0.4554646809105149,50,government-yield fallback (contains term/risk premia),2.6348067380914086,prior historical origins
+8,2028Q2,2.3970088385323893,2.190674973621159,,3.1275687541,0.800599267056587,46,government-yield fallback (contains term/risk premia),2.3970088385323893,prior historical origins

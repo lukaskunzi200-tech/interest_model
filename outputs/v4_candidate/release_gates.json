@@ -1,0 +1,24 @@
+{
+  "status": "candidate",
+  "passed": false,
+  "reasons": [
+    "strict provider-vintage histories are incomplete",
+    "posterior medians with factor uncertainty are incomplete",
+    "the delayed supply pass-through state is incomplete",
+    "the slow r-star state is incomplete",
+    "the censored effective-lower-bound measurement is incomplete",
+    "hierarchical cross-region estimation is incomplete",
+    "OIS/futures and policy-survey adapters are incomplete",
+    "three-month oil sign restrictions fail with the available quantity proxy",
+    "optimizer convergence or parameter-bound criterion failed",
+    "one or more indicator blocks fail stability/improvement gates",
+    "EA ensemble lacks complete finite metrics or does not beat every best standalone primary horizon by 3%",
+    "US ensemble lacks complete finite metrics or does not beat every best standalone primary horizon by 3%",
+    "EA horizon 1 empirical density coverage is materially miscalibrated",
+    "EA horizon 2 empirical density coverage is materially miscalibrated",
+    "EA horizon 4 empirical density coverage is materially miscalibrated",
+    "US horizon 1 empirical density coverage is materially miscalibrated",
+    "US horizon 2 empirical density coverage is materially miscalibrated",
+    "US horizon 4 empirical density coverage is materially miscalibrated"
+  ]
+}

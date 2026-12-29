@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zinsmodell-thesis"
+version = "0.4.0"
+description = "Demand-Supply-Zinsmodell für EZB und Fed"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "pandas", "statsmodels", "matplotlib", "requests", "xlrd", "openpyxl", "nbformat", "nbclient", "ipykernel"]
+
+[project.optional-dependencies]
+dev = ["pytest", "jupyter"]
+
+[project.scripts]
+zinsmodell = "zinsmodell.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["zinsmodell*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

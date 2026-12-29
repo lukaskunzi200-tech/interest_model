@@ -1,0 +1,26 @@
+period,name,region,source,series_id,frequency,transformation,surprise_model,block,theoretical_sign,unit,release_lag_days,vintage_source,license_status,production_status,evidence,available
+0,us_real_consumption,US,BEA/FRED,PCEC96,M,3m annualized log change,causal AR(2) plus lagged block factor,demand,1,index,35.0,,public,production,,True
+1,us_retail,US,Census/FRED,RSAFS,M,3m annualized log change,causal AR(2) plus lagged block factor,demand,1,index,16.0,,public,production,,True
+2,us_industrial_production,US,FRB/FRED,INDPRO,M,3m annualized log change,causal AR(2) plus lagged block factor,demand,1,index,20.0,,public,production,,True
+3,us_payrolls,US,BLS/FRED,PAYEMS,M,3m annualized log change,causal AR(2) plus lagged block factor,demand,1,index,8.0,ALFRED,public,production,,True
+4,us_labor_tightness,US,BLS/FRED,JTSJOL/UNEMPLOY,M,vacancies / unemployed,causal AR(2) plus lagged block factor,demand,1,index,40.0,,public,production,,True
+5,us_initial_claims,US,DOL/FRED,ICSA,W,log change,causal AR(2) plus lagged block factor,demand,-1,index,5.0,,public,production,,True
+6,us_loan_demand,US,Federal Reserve SLOOS,DRSDCILM,Q,level,causal AR(2) plus lagged block factor,demand,1,index,35.0,,public,production,,True
+7,us_credit_standards,US,Federal Reserve SLOOS,DRTSCILM,Q,"level, reversed",causal AR(2) plus lagged block factor,demand,-1,index,35.0,,public,production,,True
+8,us_anfci,US,Chicago Fed,ANFCI,W,"level, reversed",causal AR(2) plus lagged block factor,demand,-1,index,7.0,,public,production,,True
+9,us_ebp,US,Federal Reserve Board,EBP,M,"level, reversed",causal AR(2) plus lagged block factor,demand,-1,index,5.0,,public,production,,True
+10,oil_supply,ALL,EIA/Dallas Fed,sign-restricted oil VAR,M,structural innovation,causal AR(2) plus lagged block factor,supply,1,index,70.0,,public,production,,False
+11,gscpi,ALL,New York Fed,GSCPI,M,level,causal AR(2) plus lagged block factor,supply,1,index,5.0,,public,production,,True
+12,freight_supply_news,ALL,public shipping panel,,M,demand/fuel/capacity residual,causal AR(2) plus lagged block factor,supply,1,index,30.0,,public,challenger,,False
+13,food_prices,ALL,IMF primary commodity prices,PFOODINDEXM,M,3m annualized log change,causal AR(2) plus lagged block factor,supply,1,index,10.0,,public,production,,True
+14,us_import_prices_nonfuel,US,BLS,,M,3m annualized log change,causal AR(2) plus lagged block factor,supply,1,index,15.0,,public,challenger,,False
+15,us_trimmed_mean_pce,US,Dallas Fed/FRED,PCETRIM12M159SFRBDAL,M,level,causal AR(2) plus lagged block factor,persistence,1,index,30.0,,public,production,,True
+16,us_median_cpi,US,Cleveland Fed/FRED,MEDCPIM158SFRBCLE,M,level,causal AR(2) plus lagged block factor,persistence,1,index,15.0,,public,production,,True
+17,us_cie,US,Federal Reserve Board,CIE,Q,level,causal AR(2) plus lagged block factor,expectations,1,index,17.0,quarterly releases revise history,public,challenger,,True
+18,us_eci_wages,US,BLS/FRED,ECIWAG,Q,year-over-year log change,causal AR(2) plus lagged block factor,persistence,1,index,35.0,,public,production,,True
+19,us_rstar,US,Federal Reserve Board,real-time global longer-run neutral rate,H,last released level,causal AR(2) plus lagged block factor,rstar_control,1,index,35.0,monthly archived releases,public,production,,True
+20,us_inflation_shock_momentum,US,San Francisco Fed,ISMI,M,published component momentum,causal AR(2) plus lagged block factor,persistence,1,index,35.0,causal reconstruction required,public,challenger,,True
+21,us_new_tenant_rent,US,BLS,,Q,growth and new-existing spread,causal AR(2) plus lagged block factor,housing,1,index,45.0,,public,challenger,,False
+22,us_policy_futures,US,CME/FRED adapter,,D,quarter-end expected policy rate,causal AR(2) plus lagged block factor,policy_benchmark,1,index,0.0,,public,adapter_required,,False
+23,us_policy_survey,US,NY Fed SME/SPF/SEP adapter,,Q,median and distribution,causal AR(2) plus lagged block factor,survey_benchmark,1,index,,,public,adapter_required,,False
+24,vix,ALL,Cboe/FRED,VIXCLS,D,innovation,causal AR(2) plus lagged block factor,diagnostic,1,index,0.0,,public,diagnostic,,True

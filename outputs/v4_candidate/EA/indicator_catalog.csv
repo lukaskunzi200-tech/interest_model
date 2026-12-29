@@ -1,0 +1,23 @@
+period,name,region,source,series_id,frequency,transformation,surprise_model,block,theoretical_sign,unit,release_lag_days,vintage_source,license_status,production_status,evidence,available
+0,ea_retail,EA,Eurostat,sts_trtu_m,M,3m annualized log change,causal AR(2) plus lagged block factor,demand,1,index,35.0,,public,production,,True
+1,ea_industrial_production,EA,Eurostat,sts_inpr_m,M,3m annualized log change,causal AR(2) plus lagged block factor,demand,1,index,45.0,,public,production,,True
+2,ea_unemployment,EA,Eurostat,une_rt_m,M,"change, reversed",causal AR(2) plus lagged block factor,demand,-1,index,35.0,,public,production,,True
+3,ea_vacancy_unemployment,EA,Eurostat,jvs_q_nace2/une_nb_m,Q,vacancies / unemployed,causal AR(2) plus lagged block factor,demand,1,index,75.0,,public,challenger,,False
+4,ea_labour_limiting_production,EA,European Commission BCS,,Q,release surprise,causal AR(2) plus lagged block factor,demand,1,index,1.0,,public,challenger,,False
+5,ea_loan_demand,EA,ECB BLS,BLS,Q,level,causal AR(2) plus lagged block factor,demand,1,index,20.0,,public,production,,True
+6,ea_credit_standards,EA,ECB BLS,BLS,Q,"level, reversed",causal AR(2) plus lagged block factor,demand,-1,index,20.0,,public,production,,True
+7,ea_ciss,EA,ECB,CISS,W,"level, reversed",causal AR(2) plus lagged block factor,demand,-1,index,2.0,,public,production,,True
+8,oil_supply,ALL,EIA/Dallas Fed,sign-restricted oil VAR,M,structural innovation,causal AR(2) plus lagged block factor,supply,1,index,70.0,,public,production,,False
+9,gscpi,ALL,New York Fed,GSCPI,M,level,causal AR(2) plus lagged block factor,supply,1,index,5.0,,public,production,,True
+10,freight_supply_news,ALL,public shipping panel,,M,demand/fuel/capacity residual,causal AR(2) plus lagged block factor,supply,1,index,30.0,,public,challenger,,False
+11,food_prices,ALL,IMF primary commodity prices,PFOODINDEXM,M,3m annualized log change,causal AR(2) plus lagged block factor,supply,1,index,10.0,,public,production,,True
+12,ea_gas,EA,World Bank,European gas,M,3m annualized log change,causal AR(2) plus lagged block factor,supply,1,index,15.0,,public,production,,True
+13,ea_electricity_wholesale,EA,ENTSO-E,,D,demand-adjusted change,causal AR(2) plus lagged block factor,supply,1,index,2.0,,public,challenger,,False
+14,ea_ppi_energy,EA,Eurostat,sts_inppd_m energy,M,3m annualized log change,causal AR(2) plus lagged block factor,supply,1,index,45.0,,public,production,,True
+15,ea_ppi_intermediate,EA,Eurostat,sts_inppd_m intermediate,M,3m annualized log change,causal AR(2) plus lagged block factor,supply,1,index,45.0,,public,production,,True
+16,ea_rstar,EA,Federal Reserve Board,real-time global longer-run neutral rate,H,last released level,causal AR(2) plus lagged block factor,rstar_control,1,index,35.0,monthly archived releases,public,production,,True
+17,ea_pcci,EA,ECB,PCCI,M,level,causal AR(2) plus lagged block factor,persistence,1,index,35.0,causal reconstruction required,public,challenger,,True
+18,ea_pccix,EA,ECB,PCCIx,M,level,causal AR(2) plus lagged block factor,persistence,1,index,35.0,causal reconstruction required,public,challenger,,True
+19,ea_ois,EA,ECB/market adapter,,D,quarter-end expected DFR,causal AR(2) plus lagged block factor,policy_benchmark,1,index,0.0,,public,adapter_required,,False
+20,ea_policy_survey,EA,ECB SMA adapter,,Q,median and distribution,causal AR(2) plus lagged block factor,survey_benchmark,1,index,,,public,adapter_required,,False
+21,vix,ALL,Cboe/FRED,VIXCLS,D,innovation,causal AR(2) plus lagged block factor,diagnostic,1,index,0.0,,public,diagnostic,,True

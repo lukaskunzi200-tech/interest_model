@@ -1,0 +1,11 @@
+region,block,available_series,sign_stability,improvement_pct,production_eligible,reason
+EA,real_demand,3,0.9444444444444444,,False,nested leave-one-block-out RMSE not yet computed
+EA,credit,3,1.0,,False,nested leave-one-block-out RMSE not yet computed
+EA,transport,1,1.0,,False,nested leave-one-block-out RMSE not yet computed
+EA,energy_input_costs,3,1.0,,False,nested leave-one-block-out RMSE not yet computed
+EA,food,1,1.0,,False,nested leave-one-block-out RMSE not yet computed
+US,real_demand,3,0.9846153846153847,,False,nested leave-one-block-out RMSE not yet computed
+US,labour,3,1.0,,False,nested leave-one-block-out RMSE not yet computed
+US,credit,4,0.9905660377358491,,False,nested leave-one-block-out RMSE not yet computed
+US,transport,1,1.0,,False,nested leave-one-block-out RMSE not yet computed
+US,food,1,1.0,,False,nested leave-one-block-out RMSE not yet computed
